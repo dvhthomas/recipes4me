@@ -39,7 +39,7 @@ difficulty: "Easy"
 - Fresh fruit (berries or sliced peaches)
 
 #### Dairy & Eggs
-- French vanilla custard (smooth and completely cooled)
+- French vanilla custard (smooth and spreadable)
 - Whipping cream (for topping)
 
 #### Pantry
@@ -57,19 +57,17 @@ difficulty: "Easy"
 
 {{< instructions >}}
 
-#### Prepare the gelatin and custard
+#### Prepare the gelatin and first layer
 
 **Prepare the fruit-flavored gelatin (jelly):** Empty the gelatin powder into a heatproof bowl. Pour in the amount of boiling water recommended on the packet and stir continuously until the powder is completely dissolved with no grains remaining. Stir in the recommended amount of cold water to cool the mixture down to room temperature. Keep it in liquid form—do not refrigerate it to set beforehand.
 
-**Prepare the French vanilla custard:** If using a powdered mix or instant custard, follow the packet directions by whisking the powder with milk (and heating gently if required) until smooth and thickened. If making it from scratch, gently heat milk with vanilla, whisk egg yolks and sugar together in a separate bowl, slowly temper the eggs with the warm milk, and return to low heat while stirring constantly until it thickens enough to coat the back of a spoon. Remove from the heat, cover the surface directly with plastic wrap (or a lid) to prevent a skin from forming, and let it cool completely before assembling.
+**Layer the base and start the gelatin setting:** Arrange ladyfingers in the bottom of a large glass trifle bowl. Lightly brush with fruit juice, liqueur, or syrup if using, then scatter a layer of fresh fruit over them. Pour a portion of the room-temperature liquid gelatin over the ladyfingers and fruit so they absorb it, then let the layer set briefly (a quick chill in the fridge works well) before adding custard—otherwise the gelatin and custard will blend together instead of forming clean layers.
 
-#### Assemble and chill
+#### Make the custard and finish layering
 
-**Layer the base:** Arrange ladyfingers in the bottom of a large glass trifle bowl. Lightly brush with fruit juice, liqueur, or syrup if using, then scatter a layer of fresh fruit over them.
+**Prepare the French vanilla custard:** Make the custard *after* the gelatin. If using a packaged or instant custard mix, don't make it too far in advance—it sets up quickly, so wait until you're almost ready to layer, then follow the packet directions by whisking the powder with milk (and heating gently if required) until smooth and thickened. If making custard from scratch, gently heat milk with vanilla, whisk egg yolks and sugar together in a separate bowl, slowly temper the eggs with the warm milk, and return to low heat while stirring constantly until it thickens enough to coat the back of a spoon; cover the surface directly with plastic wrap to prevent a skin from forming and cool until spreadable.
 
-**Add gelatin and custard:** Pour the room-temperature liquid gelatin over the ladyfingers and fruit so they absorb it. Spoon an even layer of cooled French vanilla custard on top.
-
-**Repeat and chill:** Repeat the layers (ladyfingers, fresh fruit, liquid gelatin, and custard) until the bowl is nearly full, finishing with custard or fruit. Cover and refrigerate for at least 4 hours (or overnight) until set.
+**Add custard, repeat, and chill:** Once the gelatin layer has firmed up enough to hold a clean boundary, spoon an even layer of custard over the top. Repeat the layers—ladyfingers, fresh fruit, liquid gelatin (letting it set briefly before adding custard), and custard—until the bowl is nearly full, finishing with custard or fruit. Cover and refrigerate for at least 4 hours (or overnight) until fully set.
 
 #### Top and serve
 
@@ -86,7 +84,8 @@ difficulty: "Easy"
 **Variations:** Swap berries for sliced peaches or other ripe seasonal fruit. Brush the ladyfingers with sherry or a fruit liqueur for a traditional version, or use fruit juice or syrup to keep it alcohol-free.
 
 **Tips:**
-- Press plastic wrap directly onto the surface of the warm custard while it cools to prevent a skin from forming.
-- Pour the gelatin while it is still liquid at room temperature so the ladyfingers soak it up and the layers set cleanly in the fridge.
+- Make the custard *after* the gelatin—packaged custard sets fast, so avoid making it too far ahead or it will be too firm to spread smoothly.
+- For crisp, distinct layers, let each gelatin layer set briefly over the ladyfingers and fruit before spooning the custard on top so the two don't blend together.
+- If making warm custard from scratch, press plastic wrap directly onto the surface while it cools to prevent a skin from forming.
 
 {{< /recipe >}}
